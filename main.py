@@ -96,6 +96,7 @@ def main():
     print("Results saved to:")
     print(output_path.as_posix())
     print("=" * 40)
+    print("=" * 40)
 
 
 if __name__ == "__main__":
